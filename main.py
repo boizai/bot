@@ -4,7 +4,7 @@ from aiogram import Bot, Dispatcher
 from aiogram.types import Message
 from aiogram.filters import CommandStart
 
-TOKEN = "TOKEN"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 bot = Bot(token='8711207060:AAGplmGxMMNn7AhNLzhdI3RR4rpfgn_0QHI')
 dp = Dispatcher()
